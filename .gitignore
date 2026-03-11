@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+configs/wireguard/client/private.key
+configs/wireguard/client/public.key
+configs/wireguard/client/wg0.conf
+configs/wireguard/server/private.key
+configs/wireguard/server/public.key
+configs/wireguard/server/wg0.conf
+
+apps/control-server/generated/

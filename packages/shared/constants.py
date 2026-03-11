@@ -1,0 +1,5 @@
+API_PREFIX = "/api/v1"
+DEFAULT_INTERFACE_NAME = "wg0"
+STATUS_OK = "ok"
+STATUS_REGISTERED = "registered"
+STATUS_CONFIG_GENERATED = "config-generated"

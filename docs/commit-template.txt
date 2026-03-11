@@ -1,0 +1,14 @@
+<type>(<scope>): <subject>
+
+Why:
+- <变更目的>
+
+What:
+- <关键改动 1>
+- <关键改动 2>
+
+Risk:
+- <风险点>
+
+Rollback:
+- <回滚方式>
